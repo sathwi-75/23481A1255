@@ -9,7 +9,7 @@ const Log = async (stack, level, packageName, message) => {
                 email: "sathwikadigamarthi700@gmail.com",
                 name: "Sathwika Digamarthi",
                 rollNo: "23481A1255",
-                accessCode: "xgAsNC",
+                accessCode: "",
                 clientID: "d9cbb699-6a27-44a5-8d59-8b1befa816da",
                 clientSecret: "tVJaaaRB5eXcRXeM"
             }
